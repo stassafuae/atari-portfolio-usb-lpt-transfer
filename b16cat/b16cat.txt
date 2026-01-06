@@ -1,0 +1,13 @@
+The following steps create a minimal HEX loader (b16cat.com) on the Atari Portfolio.
+
+1. Enable NUM LOCK (Atari + LOCK).
+
+2. At DOS prompt, type exactly (Format: \xxx = Alt + 3 digits on numeric red keypad; ^X = Ctrl + letter; [SPACE] = Spacebar)
+	echo 1 \210 \180 ^P \208 \236 \205 ! \168 @ u ^T \168 [SPACE] t \242 \168 ^P u ^P \168 ^A u ^X \180 ^B \205 ! 1 \210 \235 \226 ^D ^E ^D ^D $ ^O \177 ^D \211 \226 0 \228 ^A \194 \235 \210 \205 [SPACE] \144 > b16cat.com
+	
+3. Convert a hex file (bytes separated by spaces, ended with !) to a program:
+	b16cat.com < ppfr.hex > ppfr.com
+
+This hex compiler method allows loading programs without special hardware. For alternative methods and details, see the original articles:
+	https://palmtop.cosi.com.pl/2014/03/15/dhs-hacks-for-the-portfolio/
+	http://palmtop.cosi.com.pl/2011/06/17/atari-portfolio-and-no-file-transfer-device/
